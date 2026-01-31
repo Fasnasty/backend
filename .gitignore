@@ -1,0 +1,17 @@
+# 依賴套件（體積太大，不傳）
+node_modules/
+
+# Firebase 管理員金鑰（極度敏感，絕對不傳！）
+serviceAccountKey.json
+
+# 環境變數設定檔（內含敏感網址或金鑰）
+.env
+
+# 日誌檔案
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 作業系統暫存檔
+.DS_Store
+Thumbs.db
